@@ -10,3 +10,6 @@ Use the space bar to make the dino jump. The goal is to jump over all the Christ
 |----|----|----|----|
 |💻 Aidan Jackson| [AidanJack](https://github.com/AidanJack)| Software Engineering|U3|
 |💻 Sandy Lao|  [sandyl289](https://github.com/sandyl289)|Software Engineering|U3|
+
+# 🔗 Link to Code repository
+https://github.com/sandyl289/XmasDash
