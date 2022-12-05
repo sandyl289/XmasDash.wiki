@@ -15,3 +15,12 @@ Use the `space bar` to make the dino jump. The goal is to jump over all the Chri
 
 # 🔗 Link to Code repository
 https://github.com/sandyl289/XmasDash
+
+# Screenshots of our Game 📸
+# Playing
+![image](https://user-images.githubusercontent.com/70775435/205747483-4744503c-c21e-41fe-aaad-ba9a046c78fc.png)
+# Jumping
+![image](https://user-images.githubusercontent.com/70775435/205747560-37d6b965-365c-47ed-b1c1-3f5f650a992f.png)
+## Game Over
+![image](https://user-images.githubusercontent.com/70775435/205747668-47a4dec7-62de-480b-a779-50ae255a765d.png)
+
