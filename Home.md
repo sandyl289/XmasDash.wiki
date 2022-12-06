@@ -2,6 +2,10 @@
 A project inspired by [Dino T-Rex (Chrome Dino)](https://dino-chrome.com/en) game.  
 This project was done for ECSE 437 Software Delivery Final Project.  
 
+# Download Game ⬇
+Click [here](https://github.com/sandyl289/XmasDash/raw/main/Executable/XmasDash.jar) to download the `XmasDash.jar`.
+Navigate to the directory where `XmasDash.jar` is and run `java -jar XmasDash.jar` command.
+
 # How to Play 🎮
 Use the `space bar` to make the dino jump. The goal is to jump over all the Christmas trees 🎄.
 - Press `R` key to restart the game
